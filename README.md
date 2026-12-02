@@ -1,12 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/banner-light.png">
-  <img alt="comic-scroll-explainer" src="docs/assets/banner-light.png" width="100%">
-</picture>
-
-<br>
 
 <h1>comic-scroll-explainer 竖屏长漫画解说</h1>
 
